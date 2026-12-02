@@ -230,6 +230,11 @@
         "type": "water"
     },
     {
+        "id": "CHILLING_WATER_PLUS",
+        "name": "찬물끼얹기+",
+        "type": "water"
+    },
+    {
         "id": "CLANGING_SCALES",
         "name": "스케일노이즈",
         "type": "dragon"
@@ -1446,7 +1451,7 @@
     },
     {
         "id": "SOAK",
-        "name": "Soak",
+        "name": "물붓기",
         "type": "water"
     },
     {
