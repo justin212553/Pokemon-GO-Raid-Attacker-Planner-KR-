@@ -9767,6 +9767,29 @@
     "shadow_eligible": false
   },
   {
+    "id": 317,
+    "name": "꿀꺽몬",
+    "types": [
+      "poison",
+      "none"
+    ],
+    "fast_moves": [
+      "INFESTATION",
+      "ROCK_SMASH",
+      "MUD_SHOT"
+    ],
+    "charged_moves": [
+      "GUNK_SHOT",
+      "ICE_BEAM",
+      "SLUDGE_BOMB",
+      "ACID_SPRAY",
+      "SLUDGE"
+    ],
+    "fast_elite_moves": [],
+    "charged_elite_moves": [],
+    "shadow_eligible": false
+  },
+  {
     "id": 318,
     "name": "샤프니아",
     "types": [
