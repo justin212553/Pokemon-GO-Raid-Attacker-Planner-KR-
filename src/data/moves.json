@@ -60,6 +60,11 @@
         "type": "water"
     },
     {
+        "id": "ARMOR_CANNON",
+        "name": "Armor Cannon",
+        "type": "fire"
+    },
+    {
         "id": "ASTONISH",
         "name": "놀래키기",
         "type": "ghost"
@@ -108,6 +113,11 @@
         "id": "BITE",
         "name": "물기",
         "type": "dark"
+    },
+    {
+        "id": "BITTER_BLADE",
+        "name": "Bitter Blade",
+        "type": "fire"
     },
     {
         "id": "BLAST_BURN",
@@ -317,6 +327,11 @@
     {
         "id": "DISCHARGE",
         "name": "방전",
+        "type": "electric"
+    },
+    {
+        "id": "DISCHARGE_PLUS",
+        "name": "방전+",
         "type": "electric"
     },
     {
@@ -805,6 +820,11 @@
         "type": "ice"
     },
     {
+        "id": "ICE_BEAM_PLUS",
+        "name": "냉동빔+",
+        "type": "ice"
+    },
+    {
         "id": "ICE_BURN",
         "name": "콜드플레어",
         "type": "ice"
@@ -1028,6 +1048,11 @@
         "id": "MUD_SLAP",
         "name": "진흙뿌리기",
         "type": "ground"
+    },
+    {
+        "id": "MULTI_ATTACK",
+        "name": "Multi-Attack",
+        "type": "normal"
     },
     {
         "id": "MYSTICAL_FIRE",
